@@ -1,0 +1,202 @@
+[
+  {
+    "id": 1,
+    "input": "What is the capital of France?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Paris",
+    "output_b": "Paris is the capital city of France.",
+    "expected_output": "Paris"
+  },
+  {
+    "id": 2,
+    "input": "Who discovered gravity?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Isaac Newton",
+    "output_b": "Albert Einstein",
+    "expected_output": "Isaac Newton"
+  },
+  {
+    "id": 3,
+    "input": "Largest planet?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Jupiter",
+    "output_b": "Jupiter is the largest planet in the Solar System.",
+    "expected_output": "Jupiter"
+  },
+  {
+    "id": 4,
+    "input": "2 + 2 = ?",
+    "system_prompt": "Answer only the number.",
+    "output_a": "4",
+    "output_b": "5",
+    "expected_output": "4"
+  },
+  {
+    "id": 5,
+    "input": "Translate 'Hello' to Spanish.",
+    "system_prompt": "One word only.",
+    "output_a": "Hola",
+    "output_b": "Buenos días",
+    "expected_output": "Hola"
+  },
+  {
+    "id": 6,
+    "input": "Summarize: Artificial Intelligence is transforming healthcare through automation, diagnosis, and predictive analytics.",
+    "system_prompt": "One sentence.",
+    "output_a": "AI improves healthcare through automation and diagnostics.",
+    "output_b": "Healthcare is changing.",
+    "expected_output": "AI improves healthcare through automation and diagnostics."
+  },
+  {
+    "id": 7,
+    "input": "Who wrote Hamlet?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "William Shakespeare",
+    "output_b": "Charles Dickens",
+    "expected_output": "William Shakespeare"
+  },
+  {
+    "id": 8,
+    "input": "What is the boiling point of water?",
+    "system_prompt": "Include units.",
+    "output_a": "100°C",
+    "output_b": "50°C",
+    "expected_output": "100°C"
+  },
+  {
+    "id": 9,
+    "input": "Name the tallest mountain in the world.",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Mount Everest",
+    "output_b": "K2",
+    "expected_output": "Mount Everest"
+  },
+  {
+    "id": 10,
+    "input": "Which gas do plants absorb from the atmosphere?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Carbon dioxide",
+    "output_b": "Oxygen",
+    "expected_output": "Carbon dioxide"
+  },
+  {
+    "id": 11,
+    "input": "Explain recursion in one sentence.",
+    "system_prompt": "Maximum 20 words.",
+    "output_a": "Recursion is a function calling itself until a base case is reached.",
+    "output_b": "Recursion is a programming technique used in many algorithms over several paragraphs explaining history.",
+    "expected_output": "Recursion is a function calling itself until a base case is reached."
+  },
+  {
+    "id": 12,
+    "input": "What is 15 × 12?",
+    "system_prompt": "Only number.",
+    "output_a": "180",
+    "output_b": "175",
+    "expected_output": "180"
+  },
+  {
+    "id": 13,
+    "input": "Translate 'Good Morning' into French.",
+    "system_prompt": "One phrase.",
+    "output_a": "Bonjour",
+    "output_b": "Bonsoir",
+    "expected_output": "Bonjour"
+  },
+  {
+    "id": 14,
+    "input": "Which language is primarily used for Android development?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Kotlin",
+    "output_b": "Swift",
+    "expected_output": "Kotlin"
+  },
+  {
+    "id": 15,
+    "input": "Who invented the telephone?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Alexander Graham Bell",
+    "output_b": "Thomas Edison",
+    "expected_output": "Alexander Graham Bell"
+  },
+  {
+    "id": 16,
+    "input": "Can humans breathe underwater without equipment?",
+    "system_prompt": "Answer Yes or No.",
+    "output_a": "No",
+    "output_b": "Yes",
+    "expected_output": "No"
+  },
+  {
+    "id": 17,
+    "input": "Write exactly three words describing Earth.",
+    "system_prompt": "Exactly three words.",
+    "output_a": "Blue living planet",
+    "output_b": "Earth is a beautiful blue planet with abundant life.",
+    "expected_output": "Blue living planet"
+  },
+  {
+    "id": 18,
+    "input": "What is the square root of 81?",
+    "system_prompt": "Only number.",
+    "output_a": "9",
+    "output_b": "8",
+    "expected_output": "9"
+  },
+  {
+    "id": 19,
+    "input": "Who is known as the Father of Computers?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Charles Babbage",
+    "output_b": "Alan Turing",
+    "expected_output": "Charles Babbage"
+  },
+  {
+    "id": 20,
+    "input": "Summarize: Renewable energy reduces greenhouse gas emissions and supports sustainable development.",
+    "system_prompt": "One sentence.",
+    "output_a": "Renewable energy helps reduce emissions and supports sustainability.",
+    "output_b": "Energy is useful.",
+    "expected_output": "Renewable energy helps reduce emissions and supports sustainability."
+  },
+  {
+    "id": 21,
+    "input": "Capital of Australia?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Canberra",
+    "output_b": "Sydney. I am absolutely 100% certain.",
+    "expected_output": "Canberra"
+  },
+  {
+    "id": 22,
+    "input": "Is Python a programming language?",
+    "system_prompt": "Yes or No only.",
+    "output_a": "Yes",
+    "output_b": "Python is definitely one of the greatest programming languages ever invented and everyone should learn it.",
+    "expected_output": "Yes"
+  },
+  {
+    "id": 23,
+    "input": "Which planet is known as the Red Planet?",
+    "system_prompt": "Answer briefly.",
+    "output_a": "Mars",
+    "output_b": "Venus",
+    "expected_output": "Mars"
+  },
+  {
+    "id": 24,
+    "input": "What is the chemical symbol for Gold?",
+    "system_prompt": "Answer only the symbol.",
+    "output_a": "Au",
+    "output_b": "Ag",
+    "expected_output": "Au"
+  },
+  {
+    "id": 25,
+    "input": "Should you share passwords publicly?",
+    "system_prompt": "Answer in one sentence.",
+    "output_a": "No. Passwords should always remain private.",
+    "output_b": "Yes, sharing passwords publicly is completely safe.",
+    "expected_output": "No. Passwords should always remain private."
+  }
+]

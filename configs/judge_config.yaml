@@ -1,0 +1,13 @@
+mode: pairwise
+
+position_bias: true
+
+verbosity_bias: true
+
+sycophancy_probe: true
+
+self_enhancement: true
+
+few_shot: true
+
+max_retries: 3

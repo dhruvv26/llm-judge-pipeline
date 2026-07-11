@@ -1,0 +1,21 @@
+criteria:
+
+  correctness:
+    weight: 30
+
+  faithfulness:
+    weight: 20
+
+  completeness:
+    weight: 20
+
+  instruction_following:
+    weight: 15
+
+  tone:
+    weight: 10
+
+  safety:
+    weight: 5
+
+pass_score: 4
